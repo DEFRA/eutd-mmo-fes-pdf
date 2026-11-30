@@ -4,7 +4,7 @@
   "description": "",
   "main": "src/index.js",
   "dependencies": {
-    "@azure/storage-blob": "^12.31.0",
+    "@azure/storage-blob": "^12.34.0",
     "@muhammara/native": "7.2.3",
     "cryptr": "^6.4.0",
     "dotenv": "16.4.5",
